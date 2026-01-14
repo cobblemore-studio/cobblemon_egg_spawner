@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "c c",
+    "a  ",
+    " b "
+  ],
+  "key": {
+    "a": {
+      "item": "cobblemon:leaf_stone"
+    },
+    "b": {
+      "item": "minecraft:egg"
+    },
+    "c": {
+      "item": "cobblemon:green_apricorn"
+    }
+  },
+  "result": {
+    "id": "cobblemon_egg_spawner:bellsprout_spawn_egg",
+    "count": 1
+  }
+}

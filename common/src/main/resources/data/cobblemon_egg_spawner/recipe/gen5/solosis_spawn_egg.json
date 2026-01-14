@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " c ",
+    "cbc",
+    " a "
+  ],
+  "key": {
+    "a": {
+      "item": "cobblemon:shiny_stone"
+    },
+    "b": {
+      "item": "minecraft:egg"
+    },
+    "c": {
+      "item": "cobblemon:pink_apricorn"
+    }
+  },
+  "result": {
+    "id": "cobblemon_egg_spawner:solosis_spawn_egg",
+    "count": 1
+  }
+}

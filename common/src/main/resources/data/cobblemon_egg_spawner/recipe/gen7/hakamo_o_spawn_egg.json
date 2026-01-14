@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " c ",
+    "cbc",
+    " a "
+  ],
+  "key": {
+    "a": {
+      "item": "cobblemon:shiny_stone"
+    },
+    "b": {
+      "item": "cobblemon_egg_spawner:jangmo_o_spawn_egg"
+    },
+    "c": {
+      "item": "cobblemon:pink_apricorn"
+    }
+  },
+  "result": {
+    "id": "cobblemon_egg_spawner:hakamo_o_spawn_egg",
+    "count": 1
+  }
+}

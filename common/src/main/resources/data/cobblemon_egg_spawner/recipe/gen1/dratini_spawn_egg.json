@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "cbc",
+    " c "
+  ],
+  "key": {
+    "a": {
+      "item": "cobblemon:shiny_stone"
+    },
+    "b": {
+      "item": "minecraft:egg"
+    },
+    "c": {
+      "item": "cobblemon:pink_apricorn"
+    }
+  },
+  "result": {
+    "id": "cobblemon_egg_spawner:dratini_spawn_egg",
+    "count": 1
+  }
+}

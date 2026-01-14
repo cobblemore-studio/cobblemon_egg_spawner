@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " b ",
+    "cac",
+    " c "
+  ],
+  "key": {
+    "a": {
+      "item": "cobblemon:sun_stone"
+    },
+    "b": {
+      "item": "minecraft:egg"
+    },
+    "c": {
+      "item": "cobblemon:white_apricorn"
+    }
+  },
+  "result": {
+    "id": "cobblemon_egg_spawner:kabuto_spawn_egg",
+    "count": 1
+  }
+}

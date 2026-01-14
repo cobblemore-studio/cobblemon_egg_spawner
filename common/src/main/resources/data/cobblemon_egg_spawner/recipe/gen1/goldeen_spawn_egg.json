@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " c ",
+    "bc ",
+    "ac "
+  ],
+  "key": {
+    "a": {
+      "item": "cobblemon:water_stone"
+    },
+    "b": {
+      "item": "minecraft:egg"
+    },
+    "c": {
+      "item": "cobblemon:blue_apricorn"
+    }
+  },
+  "result": {
+    "id": "cobblemon_egg_spawner:goldeen_spawn_egg",
+    "count": 1
+  }
+}

@@ -1,0 +1,45 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+#issueTrackerURL = ""
+license = "MIT"
+
+[[mods]]
+modId = "cobblemon_egg_spawner"
+version = "${version}"
+displayName = "cobblemon_egg_spawner"
+authors = "Cobblemore Studios"
+description = '''
+Adds spawn eggs for all generation Pokémon, with recipes.
+'''
+logoFile = "assets/cobblemon_egg_spawner/icon.png"
+
+[[dependencies.cobblemon_egg_spawner]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.cobblemon_egg_spawner]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.cobblemon_egg_spawner]]
+modId = "architectury"
+type = "required"
+versionRange = "[13.0.8,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.cobblemon_egg_spawner]]
+modId = "cobblemon"
+type = "required"
+versionRange = "[1.7.1,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[mixins]]
+config = "cobblemon_egg_spawner.mixins.json"

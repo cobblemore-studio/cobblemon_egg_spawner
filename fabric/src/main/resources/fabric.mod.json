@@ -1,0 +1,36 @@
+  {
+    "schemaVersion": 1,
+    "id": "cobblemon_egg_spawner",
+    "version": "${version}",
+    "name": "cobblemon_egg_spawner",
+    "description": "Adds spawn eggs for all generation Pokémon, with recipes.",
+    "authors": [
+      "Cobblemore Studios"
+    ],
+    "contact": {
+      "homepage": "",
+      "sources": ""
+    },
+    "license": "MIT",
+    "icon": "assets/cobblemon_egg_spawner/icon.png",
+    "environment": "*",
+    "entrypoints": {
+      "main": [
+        "com.cobblemon_egg_spawner.fabric.CobblemonEggSpawnerModFabric"
+      ],
+      "client": [
+        "com.cobblemon_egg_spawner.fabric.client.CobblemonEggSpawnerModFabricClient"
+      ]
+    },
+    "mixins": [
+      "cobblemon_egg_spawner.mixins.json"
+    ],
+    "depends": {
+      "fabricloader": ">=0.17.2",
+      "minecraft": "~1.21.1",
+      "java": ">=21",
+      "architectury": ">=13.0.8",
+      "fabric-api": "*",
+      "cobblemon": ">=1.7.1"
+    }
+  }

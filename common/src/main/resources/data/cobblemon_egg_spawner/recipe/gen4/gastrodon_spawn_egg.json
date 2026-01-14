@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " c ",
+    "cbc",
+    " a "
+  ],
+  "key": {
+    "a": {
+      "item": "cobblemon:water_stone"
+    },
+    "b": {
+      "item": "cobblemon_egg_spawner:shellos_spawn_egg"
+    },
+    "c": {
+      "item": "cobblemon:blue_apricorn"
+    }
+  },
+  "result": {
+    "id": "cobblemon_egg_spawner:gastrodon_spawn_egg",
+    "count": 1
+  }
+}

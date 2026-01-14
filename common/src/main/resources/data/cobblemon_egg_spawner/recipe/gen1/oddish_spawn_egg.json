@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "cbc",
+    " c "
+  ],
+  "key": {
+    "a": {
+      "item": "cobblemon:leaf_stone"
+    },
+    "b": {
+      "item": "minecraft:egg"
+    },
+    "c": {
+      "item": "cobblemon:green_apricorn"
+    }
+  },
+  "result": {
+    "id": "cobblemon_egg_spawner:oddish_spawn_egg",
+    "count": 1
+  }
+}
