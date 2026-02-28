@@ -21,6 +21,11 @@ allprojects {
             name = "JEI"
             url = uri("https://maven.blamejared.com/")
         }
+        maven {
+            name = "CurseMaven"
+            url = uri("https://www.cursemaven.com")
+        }
+
 
 
         maven{ url = uri("https://dl.cloudsmith.io/public/geckolib3/geckolib/maven/")}
@@ -60,6 +65,13 @@ subprojects {
             officialMojangMappings()
             parchment("org.parchmentmc.data:parchment-${rootProject.minecraft_version}:2024.11.17@zip")
         }
+
+        modImplementation"org.jetbrains.kotlin:kotlin-stdlib:1.9.24"
+        modImplementation"org.jetbrains.kotlin:kotlin-reflect:1.9.24"
+
+
+
+        compileOnly("curse.maven:mob-grinding-utils-254241:${project.mgu_version}")
 
         modCompileOnly "mezz.jei:jei-1.21.1-common:19.21.2.313"
         modRuntimeOnly "mezz.jei:jei-1.21.1-neoforge:19.21.2.313"

@@ -1,12 +1,13 @@
 [Architectury Transformer] Architectury Runtime 5.2.87
-[Architectury Transformer DEBUG] Closed File Systems for C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\common\build\devlibs\cobblemon_egg_spawner-common-1.1.0-dev.jar
+[Architectury Transformer DEBUG] Closed File Systems for C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\common\build\devlibs\cobblemon_egg_spawner-common-1.1.1-dev.jar
 [Architectury Transformer DEBUG] Preparing tiny remapper prepared transformer: dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
-[Architectury Transformer DEBUG] Provided 97 classpath jar(s):
+[Architectury Transformer DEBUG] Provided 101 classpath jar(s):
 [Architectury Transformer DEBUG]  - C:\Users\Pedro\.gradle\caches\fabric-loom\1.21.1\neoforge\21.1.214\client-extra.jar
 [Architectury Transformer DEBUG]  - C:\Users\Pedro\.gradle\caches\modules-2\files-2.1\dev.architectury\architectury-injectables\1.0.10\62db2a366d662606d1b23ad02ccc3212ed37ec3\architectury-injectables-1.0.10.jar
 [Architectury Transformer DEBUG]  - C:\Users\Pedro\.gradle\caches\modules-2\files-2.1\net.fabricmc\fabric-loader\0.18.4\dc4682125d5db647d6ce80a98b98945835adcd4b\fabric-loader-0.18.4.jar
 [Architectury Transformer DEBUG]  - C:\Users\Pedro\.gradle\caches\modules-2\files-2.1\org.jetbrains\annotations\26.0.2\c7ce3cdeda3d18909368dfe5977332dfad326c6d\annotations-26.0.2.jar
 [Architectury Transformer DEBUG]  - C:\Users\Pedro\.gradle\caches\modules-2\files-2.1\com.google.code.findbugs\jsr305\3.0.2\25ea2e8b0c338a877313bd4672d3fe056ea78f0d\jsr305-3.0.2.jar
+[Architectury Transformer DEBUG]  - C:\Users\Pedro\.gradle\caches\modules-2\files-2.1\curse.maven\mob-grinding-utils-254241\6804869\3dffde016ec61eb3961453e7142c85d11a4f4127\mob-grinding-utils-254241-6804869.jar
 [Architectury Transformer DEBUG]  - C:\Users\Pedro\.gradle\caches\modules-2\files-2.1\net.neoforged.fancymodloader\earlydisplay\4.0.42\46555dbfff14e9e052f1f693aed14d542a74e111\earlydisplay-4.0.42.jar
 [Architectury Transformer DEBUG]  - C:\Users\Pedro\.gradle\caches\fabric-loom\forge\transformed-dependencies-v1\net\neoforged\fancymodloader\066113519a33f023f659950b734323782893e04307a337cffba547fdf648ef7a\loader\4.0.42\loader-4.0.42.jar
 [Architectury Transformer DEBUG]  - C:\Users\Pedro\.gradle\caches\modules-2\files-2.1\net.neoforged.accesstransformers\at-modlauncher\10.0.1\5aba50202aceead086bc09fbc2751c9f05cb4890\at-modlauncher-10.0.1.jar
@@ -94,23 +95,26 @@
 [Architectury Transformer DEBUG]  - C:\Users\Pedro\.gradle\caches\fabric-loom\minecraftMaven\net\minecraft\neoforge-21.1.214-minecraft-merged\1.21.1-loom.mappings.1_21_1.layered+hash.729445375-v2-neoforge-21.1.214\neoforge-21.1.214-minecraft-merged-1.21.1-loom.mappings.1_21_1.layered+hash.729445375-v2-neoforge-21.1.214.jar
 [Architectury Transformer DEBUG]  - C:\Users\Pedro\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-native-epoll\4.1.97.Final\54188f271e388e7f313aea995e82f58ce2cdb809\netty-transport-native-epoll-4.1.97.Final-linux-x86_64.jar
 [Architectury Transformer DEBUG]  - C:\Users\Pedro\.gradle\caches\modules-2\files-2.1\io.netty\netty-transport-native-epoll\4.1.97.Final\5514744c588190ffda076b35a9b8c9f24946a960\netty-transport-native-epoll-4.1.97.Final-linux-aarch_64.jar
+[Architectury Transformer DEBUG]  - C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\.gradle\loom-cache\remapped_mods\remapped\org\jetbrains\kotlin\kotlin-reflect-ed3942fc\1.9.24\kotlin-reflect-ed3942fc-1.9.24.jar
+[Architectury Transformer DEBUG]  - C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\.gradle\loom-cache\remapped_mods\remapped\org\jetbrains\kotlin\kotlin-stdlib-ed3942fc\1.9.24\kotlin-stdlib-ed3942fc-1.9.24.jar
 [Architectury Transformer DEBUG]  - C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\.gradle\loom-cache\remapped_mods\remapped\dev\architectury\architectury-neoforge-ed3942fc\13.0.8\architectury-neoforge-ed3942fc-13.0.8.jar
-[Architectury Transformer DEBUG]  - C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\.gradle\loom-cache\remapped_mods\remapped\com\cobblemon\neoforge-ed3942fc\1.7.1+1.21.1\neoforge-ed3942fc-1.7.1+1.21.1.jar
+[Architectury Transformer DEBUG]  - C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\.gradle\loom-cache\remapped_mods\remapped\com\cobblemon\neoforge-ed3942fc\1.7.3+1.21.1\neoforge-ed3942fc-1.7.3+1.21.1.jar
+[Architectury Transformer DEBUG]  - C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\.gradle\loom-cache\remapped_mods\remapped\org\jetbrains\annotations-ed3942fc\13.0\annotations-ed3942fc-13.0.jar
 [Architectury Transformer DEBUG]  - C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\.gradle\loom-cache\remapped_mods\remapped\mezz\jei\jei-1.21.1-common-ed3942fc\19.21.2.313\jei-1.21.1-common-ed3942fc-19.21.2.313.jar
 [Architectury Transformer DEBUG]  - C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\.gradle\loom-cache\remapped_mods\remapped\mezz\jei\jei-1.21.1-core-ed3942fc\19.21.2.313\jei-1.21.1-core-ed3942fc-19.21.2.313.jar
 [Architectury Transformer DEBUG]  - C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\.gradle\loom-cache\remapped_mods\remapped\mezz\jei\jei-1.21.1-common-api-ed3942fc\19.21.2.313\jei-1.21.1-common-api-ed3942fc-19.21.2.313.jar
-[Architectury Transformer] Read classpath in 4.175 s
-[Architectury Transformer DEBUG] Closed File Systems for C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\common\build\devlibs\cobblemon_egg_spawner-common-1.1.0-dev.jar
-[Architectury Transformer DEBUG] Transforming 6 transformer(s) from C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\common\build\devlibs\cobblemon_egg_spawner-common-1.1.0-dev.jar to C:\Users\Pedro\AppData\Local\Temp\17511800901618332306.jar: 
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformExpectPlatform@1542af63
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.RemapInjectables@ecfbe91
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformPlatformOnly@20ed3303
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformNeoForgeAnnotations@3adbe50f
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformNeoForgeEnvironment@3a627c80
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.GenerateFakeNeoForgeMod@49aa766b
-[Architectury Transformer DEBUG] Transforming from C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\common\build\devlibs\cobblemon_egg_spawner-common-1.1.0-dev.jar to C:\Users\Pedro\AppData\Local\Temp\17511800901618332306.jar with 6 transformer(s) on dev.architectury.transformer.handler.SimpleTransformerHandler
+[Architectury Transformer] Read classpath in 4.789 s
+[Architectury Transformer DEBUG] Closed File Systems for C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\common\build\devlibs\cobblemon_egg_spawner-common-1.1.1-dev.jar
+[Architectury Transformer DEBUG] Transforming 6 transformer(s) from C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\common\build\devlibs\cobblemon_egg_spawner-common-1.1.1-dev.jar to C:\Users\Pedro\AppData\Local\Temp\1262455496932149210.jar: 
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformExpectPlatform@49aa766b
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.RemapInjectables@963176
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformPlatformOnly@65004ff6
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformNeoForgeAnnotations@4cafa9aa
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformNeoForgeEnvironment@562c877a
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.GenerateFakeNeoForgeMod@67001148
+[Architectury Transformer DEBUG] Transforming from C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\common\build\devlibs\cobblemon_egg_spawner-common-1.1.1-dev.jar to C:\Users\Pedro\AppData\Local\Temp\1262455496932149210.jar with 6 transformer(s) on dev.architectury.transformer.handler.SimpleTransformerHandler
 [Architectury Transformer DEBUG] Remapping with 1 mapping provider(s):
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformNeoForgeEnvironment$$Lambda/0x000002028102f860@73a00e09
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformNeoForgeEnvironment$$Lambda/0x000002872b02f860@773c0293
 [Architectury Transformer DEBUG] Remapping Classes:
 [Architectury Transformer DEBUG] net/fabricmc/api/EnvType -> net/neoforged/api/distmarker/Dist
 [Architectury Transformer DEBUG] net/fabricmc/api/Environment -> net/neoforged/api/distmarker/OnlyIn
@@ -119,45 +123,45 @@
 [Architectury Transformer DEBUG] Writing com/cobblemon_egg_spawner/items/CobblemonEggSpawnerItems with maxs=true frames=true
 [Architectury Transformer DEBUG] Writing com/cobblemon_egg_spawner/items/pokemon_class/PokemonSpawnEggItem with maxs=true frames=true
 [Architectury Transformer DEBUG] Writing com/cobblemon_egg_spawner/tabs/CobblemonEggSpawnerTabs with maxs=true frames=true
-[Architectury Transformer DEBUG] Closed File Systems for C:\Users\Pedro\AppData\Local\Temp\17511800901618332306.jar
-[Architectury Transformer] Listening at C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\common\build\devlibs\cobblemon_egg_spawner-common-1.1.0-dev.jar
-[Architectury Transformer DEBUG] Temporary jar [C:\Users\Pedro\AppData\Local\Temp\17511800901618332306.jar] contains packages: com.cobblemon_egg_spawner.items, com.cobblemon_egg_spawner.items.pokemon_class, com.cobblemon_egg_spawner.tabs, com.cobblemon_egg_spawner
-[Architectury Transformer DEBUG] Closed File Systems for C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\common\build\devlibs\cobblemon_egg_spawner-common-1.1.0-dev.jar
+[Architectury Transformer DEBUG] Closed File Systems for C:\Users\Pedro\AppData\Local\Temp\1262455496932149210.jar
+[Architectury Transformer] Listening at C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\common\build\devlibs\cobblemon_egg_spawner-common-1.1.1-dev.jar
+[Architectury Transformer DEBUG] Temporary jar [C:\Users\Pedro\AppData\Local\Temp\1262455496932149210.jar] contains packages: com.cobblemon_egg_spawner.items, com.cobblemon_egg_spawner.items.pokemon_class, com.cobblemon_egg_spawner.tabs, com.cobblemon_egg_spawner
+[Architectury Transformer DEBUG] Closed File Systems for C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\common\build\devlibs\cobblemon_egg_spawner-common-1.1.1-dev.jar
 [Architectury Transformer DEBUG] Classpath entry [C:\Users\Pedro\Desktop\intelij\Neoforge.Fabric.1.21.1\cobblemon_egg_spawner\neoforge\build\resources\main] contains packages: 
 [Architectury Transformer DEBUG] Transforming from com/cobblemon_egg_spawner/CobblemonEggSpawnerMod.class to com/cobblemon_egg_spawner/CobblemonEggSpawnerMod.class with 6 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
 [Architectury Transformer DEBUG] Remapping with 1 mapping provider(s):
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformNeoForgeEnvironment$$Lambda/0x000002028102f860@73a00e09
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformNeoForgeEnvironment$$Lambda/0x000002872b02f860@773c0293
 [Architectury Transformer DEBUG] Remapping with Dirty Mappings...
 [Architectury Transformer DEBUG] Remapping Classes:
 [Architectury Transformer DEBUG] net/fabricmc/api/EnvType -> net/neoforged/api/distmarker/Dist
 [Architectury Transformer DEBUG] net/fabricmc/api/Environment -> net/neoforged/api/distmarker/OnlyIn
 [Architectury Transformer DEBUG] Found class transformer
 [Architectury Transformer DEBUG] Writing com/cobblemon_egg_spawner/CobblemonEggSpawnerMod with maxs=true frames=true
-[Architectury Transformer DEBUG] Transformed com/cobblemon_egg_spawner/CobblemonEggSpawnerMod in 143.3 ms
-[Architectury Transformer DEBUG] Transforming from com/cobblemon_egg_spawner/tabs/CobblemonEggSpawnerTabs.class to com/cobblemon_egg_spawner/tabs/CobblemonEggSpawnerTabs.class with 6 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
-[Architectury Transformer DEBUG] Remapping with 1 mapping provider(s):
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformNeoForgeEnvironment$$Lambda/0x000002028102f860@73a00e09
-[Architectury Transformer DEBUG] Remapping Classes:
-[Architectury Transformer DEBUG] net/fabricmc/api/EnvType -> net/neoforged/api/distmarker/Dist
-[Architectury Transformer DEBUG] net/fabricmc/api/Environment -> net/neoforged/api/distmarker/OnlyIn
-[Architectury Transformer DEBUG] Found class transformer
-[Architectury Transformer DEBUG] Writing com/cobblemon_egg_spawner/tabs/CobblemonEggSpawnerTabs with maxs=true frames=true
-[Architectury Transformer DEBUG] Transformed com/cobblemon_egg_spawner/tabs/CobblemonEggSpawnerTabs in 37.34 ms
+[Architectury Transformer DEBUG] Transformed com/cobblemon_egg_spawner/CobblemonEggSpawnerMod in 102.3 ms
 [Architectury Transformer DEBUG] Transforming from com/cobblemon_egg_spawner/items/CobblemonEggSpawnerItems.class to com/cobblemon_egg_spawner/items/CobblemonEggSpawnerItems.class with 6 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
 [Architectury Transformer DEBUG] Remapping with 1 mapping provider(s):
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformNeoForgeEnvironment$$Lambda/0x000002028102f860@73a00e09
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformNeoForgeEnvironment$$Lambda/0x000002872b02f860@773c0293
 [Architectury Transformer DEBUG] Remapping Classes:
 [Architectury Transformer DEBUG] net/fabricmc/api/EnvType -> net/neoforged/api/distmarker/Dist
 [Architectury Transformer DEBUG] net/fabricmc/api/Environment -> net/neoforged/api/distmarker/OnlyIn
 [Architectury Transformer DEBUG] Found class transformer
 [Architectury Transformer DEBUG] Writing com/cobblemon_egg_spawner/items/CobblemonEggSpawnerItems with maxs=true frames=true
-[Architectury Transformer DEBUG] Transformed com/cobblemon_egg_spawner/items/CobblemonEggSpawnerItems in 118.1 ms
+[Architectury Transformer DEBUG] Transformed com/cobblemon_egg_spawner/items/CobblemonEggSpawnerItems in 64.16 ms
 [Architectury Transformer DEBUG] Transforming from com/cobblemon_egg_spawner/items/pokemon_class/PokemonSpawnEggItem.class to com/cobblemon_egg_spawner/items/pokemon_class/PokemonSpawnEggItem.class with 6 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
 [Architectury Transformer DEBUG] Remapping with 1 mapping provider(s):
-[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformNeoForgeEnvironment$$Lambda/0x000002028102f860@73a00e09
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformNeoForgeEnvironment$$Lambda/0x000002872b02f860@773c0293
 [Architectury Transformer DEBUG] Remapping Classes:
 [Architectury Transformer DEBUG] net/fabricmc/api/EnvType -> net/neoforged/api/distmarker/Dist
 [Architectury Transformer DEBUG] net/fabricmc/api/Environment -> net/neoforged/api/distmarker/OnlyIn
 [Architectury Transformer DEBUG] Found class transformer
 [Architectury Transformer DEBUG] Writing com/cobblemon_egg_spawner/items/pokemon_class/PokemonSpawnEggItem with maxs=true frames=true
-[Architectury Transformer DEBUG] Transformed com/cobblemon_egg_spawner/items/pokemon_class/PokemonSpawnEggItem in 29.54 ms
+[Architectury Transformer DEBUG] Transformed com/cobblemon_egg_spawner/items/pokemon_class/PokemonSpawnEggItem in 12.42 ms
+[Architectury Transformer DEBUG] Transforming from com/cobblemon_egg_spawner/tabs/CobblemonEggSpawnerTabs.class to com/cobblemon_egg_spawner/tabs/CobblemonEggSpawnerTabs.class with 6 transformer(s) on dev.architectury.transformer.handler.TinyRemapperPreparedTransformerHandler
+[Architectury Transformer DEBUG] Remapping with 1 mapping provider(s):
+[Architectury Transformer DEBUG]  - dev.architectury.transformer.transformers.TransformNeoForgeEnvironment$$Lambda/0x000002872b02f860@773c0293
+[Architectury Transformer DEBUG] Remapping Classes:
+[Architectury Transformer DEBUG] net/fabricmc/api/EnvType -> net/neoforged/api/distmarker/Dist
+[Architectury Transformer DEBUG] net/fabricmc/api/Environment -> net/neoforged/api/distmarker/OnlyIn
+[Architectury Transformer DEBUG] Found class transformer
+[Architectury Transformer DEBUG] Writing com/cobblemon_egg_spawner/tabs/CobblemonEggSpawnerTabs with maxs=true frames=true
+[Architectury Transformer DEBUG] Transformed com/cobblemon_egg_spawner/tabs/CobblemonEggSpawnerTabs in 15.83 ms

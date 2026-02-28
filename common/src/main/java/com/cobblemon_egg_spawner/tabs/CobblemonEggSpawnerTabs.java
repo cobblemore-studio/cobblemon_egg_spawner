@@ -36,71 +36,71 @@ public class CobblemonEggSpawnerTabs {
 
 
 
-            COBBLEMON_EGG_SPAWNER_GEN2 = TABS.register("cobblemon_egg_spawner_gen2", () ->
-                    CreativeTabRegistry.create(
-                            Component.translatable("category.cobblemon_egg_spawner_gen2.spawner_eggs"),
-                            () -> new ItemStack(CobblemonEggSpawnerItems.CHIKORITA_SPAWN_EGG.get()) // Substitua por um item real da categoria "Tools"
-                    )
-            );
+        COBBLEMON_EGG_SPAWNER_GEN2 = TABS.register("cobblemon_egg_spawner_gen2", () ->
+                CreativeTabRegistry.create(
+                        Component.translatable("category.cobblemon_egg_spawner_gen2.spawner_eggs"),
+                        () -> new ItemStack(CobblemonEggSpawnerItems.CHIKORITA_SPAWN_EGG.get()) // Substitua por um item real da categoria "Tools"
+                )
+        );
 
 
 
-            COBBLEMON_EGG_SPAWNER_GEN3 = TABS.register("cobblemon_egg_spawner_gen3", () ->
-                    CreativeTabRegistry.create(
-                            Component.translatable("category.cobblemon_egg_spawner_gen3.spawner_eggs"),
-                            () -> new ItemStack(CobblemonEggSpawnerItems.TORCHIC_SPAWN_EGG.get()) // Substitua por um item real da categoria "Tools"
-                    )
-            );
+        COBBLEMON_EGG_SPAWNER_GEN3 = TABS.register("cobblemon_egg_spawner_gen3", () ->
+                CreativeTabRegistry.create(
+                        Component.translatable("category.cobblemon_egg_spawner_gen3.spawner_eggs"),
+                        () -> new ItemStack(CobblemonEggSpawnerItems.TORCHIC_SPAWN_EGG.get()) // Substitua por um item real da categoria "Tools"
+                )
+        );
 
 
-            COBBLEMON_EGG_SPAWNER_GEN4 = TABS.register("cobblemon_egg_spawner_gen4", () ->
-                    CreativeTabRegistry.create(
-                            Component.translatable("category.cobblemon_egg_spawner_gen4.spawner_eggs"),
-                            () -> new ItemStack(CobblemonEggSpawnerItems.BIDOOF_SPAWN_EGG.get()) // Substitua por um item real da categoria "Tools"
-                    )
-            );
+        COBBLEMON_EGG_SPAWNER_GEN4 = TABS.register("cobblemon_egg_spawner_gen4", () ->
+                CreativeTabRegistry.create(
+                        Component.translatable("category.cobblemon_egg_spawner_gen4.spawner_eggs"),
+                        () -> new ItemStack(CobblemonEggSpawnerItems.BIDOOF_SPAWN_EGG.get()) // Substitua por um item real da categoria "Tools"
+                )
+        );
 
 
-            COBBLEMON_EGG_SPAWNER_GEN5 = TABS.register("cobblemon_egg_spawner_gen5", () ->
-                    CreativeTabRegistry.create(
-                            Component.translatable("category.cobblemon_egg_spawner_gen5.spawner_eggs"),
-                            () -> new ItemStack(CobblemonEggSpawnerItems.SNIVY_SPAWN_EGG.get()) // Substitua por um item real da categoria "Tools"
-                    )
-            );
-
-
-
-            COBBLEMON_EGG_SPAWNER_GEN6 = TABS.register("cobblemon_egg_spawner_gen6", () ->
-                    CreativeTabRegistry.create(
-                            Component.translatable("category.cobblemon_egg_spawner_gen6.spawner_eggs"),
-                            () -> new ItemStack(CobblemonEggSpawnerItems.CHESPIN_SPAWN_EGG.get()) // Substitua por um item real da categoria "Tools"
-                    )
-            );
-
-
-            COBBLEMON_EGG_SPAWNER_GEN7 = TABS.register("cobblemon_egg_spawner_gen7", () ->
-                    CreativeTabRegistry.create(
-                            Component.translatable("category.cobblemon_egg_spawner_gen7.spawner_eggs"),
-                            () -> new ItemStack(CobblemonEggSpawnerItems.ROWLET_SPAWN_EGG.get()) // Substitua por um item real da categoria "Tools"
-                    )
-            );
-
-
-            COBBLEMON_EGG_SPAWNER_GEN8 = TABS.register("cobblemon_egg_spawner_gen8", () ->
-                    CreativeTabRegistry.create(
-                            Component.translatable("category.cobblemon_egg_spawner_gen8.spawner_eggs"),
-                            () -> new ItemStack(CobblemonEggSpawnerItems.GROOKEY_SPAWN_EGG.get()) // Substitua por um item real da categoria "Tools"
-                    )
-            );
+        COBBLEMON_EGG_SPAWNER_GEN5 = TABS.register("cobblemon_egg_spawner_gen5", () ->
+                CreativeTabRegistry.create(
+                        Component.translatable("category.cobblemon_egg_spawner_gen5.spawner_eggs"),
+                        () -> new ItemStack(CobblemonEggSpawnerItems.SNIVY_SPAWN_EGG.get()) // Substitua por um item real da categoria "Tools"
+                )
+        );
 
 
 
-            COBBLEMON_EGG_SPAWNER_GEN9 = TABS.register("cobblemon_egg_spawner_gen9", () ->
-                    CreativeTabRegistry.create(
-                            Component.translatable("category.cobblemon_egg_spawner_gen9.spawner_eggs"),
-                            () -> new ItemStack(CobblemonEggSpawnerItems.SPRIGATITO_SPAWN_EGG.get()) // Substitua por um item real da categoria "Tools"
-                    )
-            );
+        COBBLEMON_EGG_SPAWNER_GEN6 = TABS.register("cobblemon_egg_spawner_gen6", () ->
+                CreativeTabRegistry.create(
+                        Component.translatable("category.cobblemon_egg_spawner_gen6.spawner_eggs"),
+                        () -> new ItemStack(CobblemonEggSpawnerItems.CHESPIN_SPAWN_EGG.get()) // Substitua por um item real da categoria "Tools"
+                )
+        );
+
+
+        COBBLEMON_EGG_SPAWNER_GEN7 = TABS.register("cobblemon_egg_spawner_gen7", () ->
+                CreativeTabRegistry.create(
+                        Component.translatable("category.cobblemon_egg_spawner_gen7.spawner_eggs"),
+                        () -> new ItemStack(CobblemonEggSpawnerItems.ROWLET_SPAWN_EGG.get()) // Substitua por um item real da categoria "Tools"
+                )
+        );
+
+
+        COBBLEMON_EGG_SPAWNER_GEN8 = TABS.register("cobblemon_egg_spawner_gen8", () ->
+                CreativeTabRegistry.create(
+                        Component.translatable("category.cobblemon_egg_spawner_gen8.spawner_eggs"),
+                        () -> new ItemStack(CobblemonEggSpawnerItems.GROOKEY_SPAWN_EGG.get()) // Substitua por um item real da categoria "Tools"
+                )
+        );
+
+
+
+        COBBLEMON_EGG_SPAWNER_GEN9 = TABS.register("cobblemon_egg_spawner_gen9", () ->
+                CreativeTabRegistry.create(
+                        Component.translatable("category.cobblemon_egg_spawner_gen9.spawner_eggs"),
+                        () -> new ItemStack(CobblemonEggSpawnerItems.SPRIGATITO_SPAWN_EGG.get()) // Substitua por um item real da categoria "Tools"
+                )
+        );
 
 
 
